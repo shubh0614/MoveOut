@@ -27,7 +27,7 @@ open /Applications/MoveOut.app
 
 If Terminal says that `xcodebuild` requires Xcode, run `sudo xcode-select -s /Applications/Xcode.app` once and try again.
 
-Prefer Xcode? Open `MoveOut.xcodeproj` and press ⌘R.
+To work on the code, open `MoveOut.xcodeproj` in Xcode and press ⌘R. Don't give that developer build Full Disk Access: Xcode lets other programs attach to it. Use the steps above for the copy you keep.
 
 ### Turn on Full Disk Access
 
@@ -66,6 +66,19 @@ The magnifying glass shows a file in Finder.
 | ⌘R | Rescan |
 | ⌘⌫ | Move the ticked files to the Trash |
 | Esc | Close the review and pick another app |
+
+## Security
+
+- MoveOut has no network code, never runs as root and never asks for your password.
+- It runs only two macOS tools, `pkgutil` and `launchctl`, and never through a shell.
+- Every path is checked again right before it is removed. System folders are always blocked.
+- The installed build uses Apple's hardened runtime and does not let other programs attach to it. To check your copy, run the command below. The result must not mention `get-task-allow`.
+
+```sh
+codesign -d --entitlements - /Applications/MoveOut.app
+```
+
+An app can claim another app's ID. MoveOut leaves files unticked when an app's signature can't be verified, but always read the list before you remove anything. Get MoveOut only from this page.
 
 ## Questions
 
