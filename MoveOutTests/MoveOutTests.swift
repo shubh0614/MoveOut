@@ -155,6 +155,15 @@ final class MoveOutTests: XCTestCase {
         XCTAssertNotNil(viewModel.onFilesSettled)
     }
 
+    func testMoveOutRefusesToRemoveItself() async {
+        let viewModel = EraserViewModel()
+        viewModel.loadApplication(at: Bundle.main.bundleURL)
+        XCTAssertEqual(viewModel.phase, .idle)
+        XCTAssertEqual(viewModel.errorMessage, "MoveOut cannot uninstall itself.")
+        let listed = await AppInspector.installedApps().map(\.name)
+        XCTAssertFalse(listed.contains("MoveOut"))
+    }
+
     func testWrongDropKeepsTheReview() throws {
         let viewModel = EraserViewModel()
         viewModel.fingerprint = fingerprint()
