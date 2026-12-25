@@ -1,0 +1,433 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AA0000010000000000000001 /* MoveOutApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000001 /* MoveOutApp.swift */; };
+		AA0000020000000000000001 /* AppFingerprint.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000020000000000000001 /* AppFingerprint.swift */; };
+		AA0000030000000000000001 /* ResidualItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000030000000000000001 /* ResidualItem.swift */; };
+		AA0000040000000000000001 /* SafetyGuard.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000040000000000000001 /* SafetyGuard.swift */; };
+		AA0000050000000000000001 /* PermissionsChecker.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000050000000000000001 /* PermissionsChecker.swift */; };
+		AA0000060000000000000001 /* AppInspector.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000060000000000000001 /* AppInspector.swift */; };
+		AA0000070000000000000001 /* ResidualScanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000070000000000000001 /* ResidualScanner.swift */; };
+		AA0000080000000000000001 /* AppUninstaller.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000080000000000000001 /* AppUninstaller.swift */; };
+		AA0000090000000000000001 /* EraserViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000090000000000000001 /* EraserViewModel.swift */; };
+		AA0000100000000000000001 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000100000000000000001 /* ContentView.swift */; };
+		AA0000110000000000000001 /* AppPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000110000000000000001 /* AppPickerView.swift */; };
+		AA0000120000000000000001 /* ReviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000120000000000000001 /* ReviewView.swift */; };
+		AA0000130000000000000001 /* ResultView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000130000000000000001 /* ResultView.swift */; };
+		AA0000140000000000000001 /* ResidualRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000140000000000000001 /* ResidualRowView.swift */; };
+		AA0000150000000000000001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BB0000150000000000000001 /* Assets.xcassets */; };
+		AA0000180000000000000001 /* CommandRunner.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000180000000000000001 /* CommandRunner.swift */; };
+		AA0000190000000000000001 /* MoveOutTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000190000000000000001 /* MoveOutTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		EE0000050000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = EE0000020000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EE0000010000000000000001;
+			remoteInfo = MoveOut;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		BB0000000000000000000001 /* MoveOut.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MoveOut.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BB0000010000000000000001 /* MoveOutApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoveOutApp.swift; sourceTree = "<group>"; };
+		BB0000020000000000000001 /* AppFingerprint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppFingerprint.swift; sourceTree = "<group>"; };
+		BB0000030000000000000001 /* ResidualItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResidualItem.swift; sourceTree = "<group>"; };
+		BB0000040000000000000001 /* SafetyGuard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafetyGuard.swift; sourceTree = "<group>"; };
+		BB0000050000000000000001 /* PermissionsChecker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PermissionsChecker.swift; sourceTree = "<group>"; };
+		BB0000060000000000000001 /* AppInspector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppInspector.swift; sourceTree = "<group>"; };
+		BB0000070000000000000001 /* ResidualScanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResidualScanner.swift; sourceTree = "<group>"; };
+		BB0000080000000000000001 /* AppUninstaller.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppUninstaller.swift; sourceTree = "<group>"; };
+		BB0000090000000000000001 /* EraserViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EraserViewModel.swift; sourceTree = "<group>"; };
+		BB0000100000000000000001 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		BB0000110000000000000001 /* AppPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppPickerView.swift; sourceTree = "<group>"; };
+		BB0000120000000000000001 /* ReviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewView.swift; sourceTree = "<group>"; };
+		BB0000130000000000000001 /* ResultView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultView.swift; sourceTree = "<group>"; };
+		BB0000140000000000000001 /* ResidualRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResidualRowView.swift; sourceTree = "<group>"; };
+		BB0000150000000000000001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		BB0000160000000000000001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		BB0000170000000000000001 /* MoveOut.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = MoveOut.entitlements; sourceTree = "<group>"; };
+		BB0000180000000000000001 /* CommandRunner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommandRunner.swift; sourceTree = "<group>"; };
+		BB0000190000000000000001 /* MoveOutTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoveOutTests.swift; sourceTree = "<group>"; };
+		BB0000200000000000000001 /* MoveOutTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MoveOutTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		CC0000010000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		DD0000010000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				DD0000020000000000000001 /* MoveOut */,
+				DD0000080000000000000001 /* MoveOutTests */,
+				DD0000030000000000000001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		DD0000020000000000000001 /* MoveOut */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000010000000000000001 /* MoveOutApp.swift */,
+				DD0000040000000000000001 /* Models */,
+				DD0000050000000000000001 /* Services */,
+				DD0000060000000000000001 /* ViewModels */,
+				DD0000070000000000000001 /* Views */,
+				BB0000150000000000000001 /* Assets.xcassets */,
+				BB0000160000000000000001 /* Info.plist */,
+				BB0000170000000000000001 /* MoveOut.entitlements */,
+			);
+			path = MoveOut;
+			sourceTree = "<group>";
+		};
+		DD0000030000000000000001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000000000000000000001 /* MoveOut.app */,
+				BB0000200000000000000001 /* MoveOutTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		DD0000040000000000000001 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000020000000000000001 /* AppFingerprint.swift */,
+				BB0000030000000000000001 /* ResidualItem.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		DD0000050000000000000001 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000040000000000000001 /* SafetyGuard.swift */,
+				BB0000050000000000000001 /* PermissionsChecker.swift */,
+				BB0000060000000000000001 /* AppInspector.swift */,
+				BB0000070000000000000001 /* ResidualScanner.swift */,
+				BB0000080000000000000001 /* AppUninstaller.swift */,
+				BB0000180000000000000001 /* CommandRunner.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		DD0000060000000000000001 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000090000000000000001 /* EraserViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		DD0000070000000000000001 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000100000000000000001 /* ContentView.swift */,
+				BB0000110000000000000001 /* AppPickerView.swift */,
+				BB0000120000000000000001 /* ReviewView.swift */,
+				BB0000130000000000000001 /* ResultView.swift */,
+				BB0000140000000000000001 /* ResidualRowView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		DD0000080000000000000001 /* MoveOutTests */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000190000000000000001 /* MoveOutTests.swift */,
+			);
+			path = MoveOutTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		EE0000010000000000000001 /* MoveOut */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FF0000020000000000000001 /* Build configuration list for PBXNativeTarget "MoveOut" */;
+			buildPhases = (
+				CC0000020000000000000001 /* Sources */,
+				CC0000010000000000000001 /* Frameworks */,
+				CC0000030000000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MoveOut;
+			productName = MoveOut;
+			productReference = BB0000000000000000000001 /* MoveOut.app */;
+			productType = "com.apple.product-type.application";
+		};
+		EE0000030000000000000001 /* MoveOutTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FF0000030000000000000001 /* Build configuration list for PBXNativeTarget "MoveOutTests" */;
+			buildPhases = (
+				CC0000040000000000000001 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				EE0000040000000000000001 /* PBXTargetDependency */,
+			);
+			name = MoveOutTests;
+			productName = MoveOutTests;
+			productReference = BB0000200000000000000001 /* MoveOutTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		EE0000020000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					EE0000010000000000000001 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					EE0000030000000000000001 = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = EE0000010000000000000001;
+					};
+				};
+			};
+			buildConfigurationList = FF0000010000000000000001 /* Build configuration list for PBXProject "MoveOut" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = DD0000010000000000000001;
+			productRefGroup = DD0000030000000000000001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				EE0000010000000000000001 /* MoveOut */,
+				EE0000030000000000000001 /* MoveOutTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		CC0000030000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA0000150000000000000001 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		CC0000020000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA0000010000000000000001 /* MoveOutApp.swift in Sources */,
+				AA0000020000000000000001 /* AppFingerprint.swift in Sources */,
+				AA0000030000000000000001 /* ResidualItem.swift in Sources */,
+				AA0000040000000000000001 /* SafetyGuard.swift in Sources */,
+				AA0000050000000000000001 /* PermissionsChecker.swift in Sources */,
+				AA0000060000000000000001 /* AppInspector.swift in Sources */,
+				AA0000070000000000000001 /* ResidualScanner.swift in Sources */,
+				AA0000080000000000000001 /* AppUninstaller.swift in Sources */,
+				AA0000090000000000000001 /* EraserViewModel.swift in Sources */,
+				AA0000100000000000000001 /* ContentView.swift in Sources */,
+				AA0000110000000000000001 /* AppPickerView.swift in Sources */,
+				AA0000120000000000000001 /* ReviewView.swift in Sources */,
+				AA0000130000000000000001 /* ResultView.swift in Sources */,
+				AA0000140000000000000001 /* ResidualRowView.swift in Sources */,
+				AA0000180000000000000001 /* CommandRunner.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CC0000040000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA0000190000000000000001 /* MoveOutTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		EE0000040000000000000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = EE0000010000000000000001 /* MoveOut */;
+			targetProxy = EE0000050000000000000001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		FF0000100000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		FF0000110000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		FF0000200000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = MoveOut/MoveOut.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MoveOut/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.shubh0614.MoveOut;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Debug;
+		};
+		FF0000210000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = MoveOut/MoveOut.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MoveOut/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.shubh0614.MoveOut;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Release;
+		};
+		FF0000300000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.shubh0614.MoveOutTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MoveOut.app/Contents/MacOS/MoveOut";
+			};
+			name = Debug;
+		};
+		FF0000310000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.shubh0614.MoveOutTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MoveOut.app/Contents/MacOS/MoveOut";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		FF0000010000000000000001 /* Build configuration list for PBXProject "MoveOut" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FF0000100000000000000001 /* Debug */,
+				FF0000110000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FF0000020000000000000001 /* Build configuration list for PBXNativeTarget "MoveOut" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FF0000200000000000000001 /* Debug */,
+				FF0000210000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FF0000030000000000000001 /* Build configuration list for PBXNativeTarget "MoveOutTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FF0000300000000000000001 /* Debug */,
+				FF0000310000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = EE0000020000000000000001 /* Project object */;
+}
